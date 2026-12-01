@@ -1,0 +1,8 @@
+# 抖音视频文案提取 - 依赖
+# 安装：
+#   python -m pip install -r requirements.txt
+
+httpx>=0.27          # 短链解析 + 视频下载
+playwright>=1.40     # 驱动真实 Chrome 抓取播放直链（复用系统 Chrome，无需下载 Chromium）
+faster-whisper>=1.0  # 本地语音转文字（CPU int8 即可）
+imageio-ffmpeg>=0.4  # 自带 ffmpeg 二进制，免装系统 ffmpeg
